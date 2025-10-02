@@ -1,10 +1,10 @@
 {
   "name": "Fihm.ai",
   "short_name": "Fihm",
-  "description": "بيت خبرة عربي ومنصة تعليمية واستشارية متخصصة في الذكاء الاصطناعي وتعلّم الآلة، تسعى إلى تعزيز المحتوى العربي وتقديم معرفة حديثة في هذا المجال المتطور.",
-  "id": "/?source=pwa",
-  "start_url": "/?source=pwa",
-  "scope": "/",
+  "description": "Fihm.ai — منصة عربية متخصصة في الذكاء الاصطناعي وتعلّم الآلة: شروحات، أدوات، ودروس عملية.",
+  "id": "https://ifihm.blogspot.com/?source=pwa",
+  "start_url": "https://ifihm.blogspot.com/?source=pwa",
+  "scope": "https://ifihm.blogspot.com/",
   "lang": "ar",
   "dir": "rtl",
   "display": "standalone",
@@ -27,7 +27,12 @@
     }
   ],
   "shortcuts": [
-    { "name": "الصفحة الرئيسية", "short_name": "الرئيسية", "url": "/", "description": "افتح Fihm.ai" }
+    {
+      "name": "الصفحة الرئيسية",
+      "short_name": "الرئيسية",
+      "url": "https://ifihm.blogspot.com/",
+      "description": "افتح Fihm.ai"
+    }
   ],
   "categories": ["education", "productivity"],
   "prefer_related_applications": false
